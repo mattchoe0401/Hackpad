@@ -5,8 +5,10 @@ It was my first time experimenting with KiCad and firmware design, so it took me
 say that, after about 10-ish hours of work, I have my own original design to share and put to use at home.
 
 Each of the 7 keys has a different function, mainly easy shortcuts that I might reprogram later depending on my needs:
+
 COPY&nbsp;&nbsp;&emsp;PASTE&emsp;&nbsp;&nbsp;UP&emsp;&emsp;&emsp;&nbsp;MUTE\
 CUT&emsp;&emsp;LEFT&emsp;&emsp;&nbsp;DOWN&emsp;&nbsp;&nbsp;RIGHT
+
 Pressing the rotary encoder mutes/unmutes, and rotating it adjusts the volume.
 
 I coded firmware to make a Bongo Cat on the OLED screen hit faster and faster as global WPM (tracked by a background Python program) increases.
