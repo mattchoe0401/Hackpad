@@ -1,14 +1,15 @@
 # Hackpad
-This Hackpad uses 7 keys and a rotary encoder, each programmed for different functions.
+This is a custom Hackpad I made for Hack Club's Fabricate, complete with 7 keys, a rotary encoder, and a 0.91-inch OLED.
 
-It has an OLED screen that uses global WPM (tracked by a background Python program) to determine when a Bongo Cat hits.
+It was my first time experimenting with KiCad and firmware design, so it took me a while to get the hang of things. But I'm proud to
+say that, after about 10-ish hours of work, I have my own original design to share and put to use at home.
 
-The keybinds are as follows:
-
+Each of the 7 keys has a different function, mainly easy shortcuts that I might reprogram later depending on my needs:
 COPY&nbsp;&nbsp;&emsp;PASTE&emsp;&nbsp;&nbsp;UP&emsp;&emsp;&emsp;&nbsp;MUTE\
 CUT&emsp;&emsp;LEFT&emsp;&emsp;&nbsp;DOWN&emsp;&nbsp;&nbsp;RIGHT
+Pressing the rotary encoder mutes/unmutes, and rotating it adjusts the volume.
 
-Pressing down the rotary encoder mutes/unmutes, while rotating it adjusts the volume.
+I coded firmware to make a Bongo Cat on the OLED screen hit faster and faster as global WPM (tracked by a background Python program) increases.
 
 # CAD Model
 <img width="1033" height="697" alt="image" src="https://github.com/user-attachments/assets/e372f754-b8ed-4acb-870a-47b4e3817ec1" />
