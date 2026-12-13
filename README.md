@@ -1,5 +1,5 @@
 # Hackpad
-This is a custom Hackpad I made for Hack Club's Fabricate, complete with 7 keys, a rotary encoder, and a 0.91-inch OLED.
+This is a custom keypad I made, complete with 7 keys, a rotary encoder, and a 0.91-inch OLED.
 
 It was my first time experimenting with KiCad and firmware design, so it took me a while to get the hang of things. But I'm proud to
 say that, after about 10-ish hours of work, I have my own original design to share and put to use at home.
